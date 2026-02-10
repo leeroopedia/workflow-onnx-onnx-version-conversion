@@ -1,0 +1,28 @@
+# ONNX Version Conversion - Default Configuration
+#
+# This file defines the default parameters for the version conversion workflow.
+
+# Target opset version for the default domain ("ai.onnx").
+# Set to the latest stable opset or adjust to match your runtime's requirements.
+target_opset: 17
+
+# Validation settings
+validation:
+  # Run the ONNX checker after conversion
+  check_model: true
+  # Enable full check (includes shape inference validation)
+  full_check: false
+
+# Output settings
+output:
+  # Suffix appended to the input filename for the converted model.
+  # Set to null to overwrite the input file.
+  suffix: "_converted"
+  # Output directory. Set to null to use the same directory as the input model.
+  output_dir: null
+  # Serialization format: protobuf, textproto, json, onnxtxt, or null (auto-detect)
+  format: null
+
+# Logging
+logging:
+  level: INFO  # DEBUG, INFO, WARNING, ERROR
